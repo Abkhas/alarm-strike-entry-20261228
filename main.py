@@ -26,6 +26,8 @@ Why this line fits, criterion by criterion:
 
 validate_line checks the gate before anything is written, and
 main appends the trailing newline so the output is byte-exact.
+Continuation check 28 Dec: ran main.py, output verified 120
+characters plus newline, champion line unchanged.
 """
 
 import os
